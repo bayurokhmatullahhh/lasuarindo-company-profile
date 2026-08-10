@@ -11,7 +11,7 @@
 <header class="relative pt-32 pb-section-lg lg:pt-48 lg:pb-32 overflow-hidden bg-inverse-surface text-inverse-on-surface">
     {{-- Background Image --}}
     <div class="absolute inset-0 z-0 opacity-40">
-        <img src="{{ asset('images/Header_hero_section_beranda.png') }}"
+        <img src="{{ asset('images/header_new_HD.png') }}"
              alt="Skyline kota modern dengan gedung pencakar langit"
              class="w-full h-full object-cover" />
         <div class="absolute inset-0 bg-gradient-to-t from-inverse-surface via-inverse-surface/60 to-transparent"></div>
@@ -176,7 +176,7 @@
 <section class="py-section-lg bg-inverse-surface text-inverse-on-surface relative overflow-hidden">
     {{-- Right Image (Desktop) --}}
     <div class="absolute right-0 top-0 bottom-0 w-1/2 hidden lg:block">
-        <img src="{{ asset('images/Gambar_Kemitraan_beranda.png') }}"
+        <img src="{{ asset('images/kemitraan_beranda_HD2.png') }}"
              alt="Gedung perkantoran modern dari sudut bawah"
              class="w-full h-full object-cover rounded-l-[3rem]" />
     </div>

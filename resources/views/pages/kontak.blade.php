@@ -20,10 +20,16 @@
             Hubungi Kami
         </div>
         <h1 class="font-display text-headline-xl md:text-display-lg text-on-primary mb-4 animate-slide-up">
-            MARI <span class="text-gradient">TERHUBUNG</span>
+            MARI BERGABUNG
+DALAM <span class="text-gradient">PERJALANAN INI</span>
         </h1>
         <p class="font-body text-body-lg text-surface-variant max-w-2xl mx-auto animate-slide-up" style="animation-delay: 0.2s;">
-            Kami siap mendengar ide, pertanyaan, dan peluang kolaborasi Anda. Hubungi kami untuk memulai perjalanan bersama.
+            Setiap perjalanan besar dimulai dari satu langkah,<br>
+            satu visi, dan satu keberanian untuk tumbuh
+            bersama.<br>
+            Lasuarindo Group terus membangun ekosistem bisnis yang
+            terintegrasi melalui kolaborasi, inovasi, dan semangat
+            menciptakan dampak nyata bagi masa depan.
         </p>
     </div>
 </section>
@@ -49,8 +55,8 @@
                     <div>
                         <h3 class="font-heading text-headline-md text-on-background font-bold mb-1">Alamat Kantor</h3>
                         <p class="font-body text-body-md text-secondary">
-                            Jakarta, Indonesia<br/>
-                            <span class="text-secondary/70">Area Jakarta Selatan</span>
+                            Jl. Tamblong No.46, Kb. Pisang, Kec. Sumur Bandung, Kota Bandung, Jawa Barat 40112, Indonesia<br/>
+                            <span class="text-secondary/70">Area Kota Bandung</span>
                         </p>
                     </div>
                 </div>
@@ -63,8 +69,8 @@
                     <div>
                         <h3 class="font-heading text-headline-md text-on-background font-bold mb-1">Email</h3>
                         <p class="font-body text-body-md text-secondary">
-                            <a href="mailto:info@lasuarindo.com" class="hover:text-primary transition-colors">info@lasuarindo.com</a><br/>
-                            <a href="mailto:partnership@lasuarindo.com" class="hover:text-primary transition-colors text-secondary/70">partnership@lasuarindo.com</a>
+                            <a href="mailto:info@lasuarindo.com" class="hover:text-primary transition-colors">info@lasuarindo.co.id</a><br/>
+                            <a href="mailto:partnership@lasuarindo.com" class="hover:text-primary transition-colors text-secondary/70">info@lasuarindo.co.id</a>
                         </p>
                     </div>
                 </div>
@@ -77,7 +83,7 @@
                     <div>
                         <h3 class="font-heading text-headline-md text-on-background font-bold mb-1">Telepon</h3>
                         <p class="font-body text-body-md text-secondary">
-                            <a href="tel:+6221XXXXXXXX" class="hover:text-primary transition-colors">+62 21 XXXX XXXX</a><br/>
+                            <a href="tel:+6221XXXXXXXX" class="hover:text-primary transition-colors">(022) 4204027</a><br/>
                             <span class="text-secondary/70">Senin - Jumat, 09:00 - 17:00 WIB</span>
                         </p>
                     </div>
@@ -184,7 +190,7 @@
 
         <div class="rounded-2xl overflow-hidden shadow-xl border border-outline-variant/30 reveal">
             <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126920.24899682762!2d106.7271528!3d-6.2297465!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e945e34b9d%3A0x5371bf0fdad786a2!2sJakarta%20Selatan%2C%20Kota%20Jakarta%20Selatan%2C%20DKI%20Jakarta!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3960.7983637172087!2d107.6119859!3d-6.9189088!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e6302dc3a29b%3A0x6002fef9a8f27807!2sJl.%20Tamblong%20No.46%2C%20Kb.%20Pisang%2C%20Kec.%20Sumur%20Bandung%2C%20Kota%20Bandung%2C%20Jawa%20Barat%2040112!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
                 width="100%"
                 height="450"
                 style="border:0;"
@@ -234,5 +240,36 @@
         </div>
     </div>
 </section>
+@endsection
 
+@section('footer')
+{{-- Footer Khusus Kontak Page (Desain Minimal) --}}
+<footer class="bg-on-background text-white w-full py-10 border-t border-surface-variant/20">
+    <div class="max-w-[1280px] mx-auto px-gutter flex flex-col lg:flex-row items-center justify-between gap-6">
+        {{-- Brand & Tagline --}}
+        <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+            <a href="{{ route('beranda') }}" class="flex items-center gap-3 font-display text-2xl font-bold text-white hover:opacity-80 transition-opacity shrink-0">
+                <img src="{{ asset('images/logoHD-rmv.png') }}" alt="PT. LASUARINDO Logo" class="h-9 w-auto object-contain">
+                <span class="tracking-wider">LASUARINDO</span>
+            </a>
+            <span class="hidden sm:inline text-surface-variant/30">|</span>
+            <p class="font-body text-sm text-surface-variant/70 max-w-md">
+                Membangun Bisnis, Menciptakan Dampak. Sebuah ekosistem teknologi kreatif dan gaya hidup.
+            </p>
+        </div>
+
+        {{-- Legal / Footer Links --}}
+        <div class="flex flex-wrap justify-center items-center gap-6 font-body text-sm text-surface-variant font-medium">
+            <a href="#" class="hover:text-surface transition-colors">Kebijakan Privasi</a>
+            <a href="#" class="hover:text-surface transition-colors">Ketentuan Layanan</a>
+            <a href="{{ route('kontak') }}" class="hover:text-surface transition-colors">Hubungan Investor</a>
+            <a href="{{ route('kontak') }}" class="hover:text-surface transition-colors">Kantor Global</a>
+        </div>
+
+        {{-- Copyright --}}
+        <div class="font-body text-sm text-surface-variant/50 text-center lg:text-right shrink-0">
+            &copy; {{ date('Y') }} PT Lasuarindo Group.
+        </div>
+    </div>
+</footer>
 @endsection

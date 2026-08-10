@@ -3,9 +3,9 @@
     <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-gutter max-w-[1280px] mx-auto mb-12">
         {{-- Brand Column --}}
         <div class="col-span-1 md:col-span-2">
-            <div class="text-headline-lg font-display font-bold text-surface mb-4 flex items-center gap-2">
-                <span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">all_inclusive</span>
-                LASUARINDO GROUP
+            <div class="text-headline-lg font-display font-bold text-surface mb-4 flex items-center gap-3">
+                <img src="{{ asset('images/logoHD-rmv.png') }}" alt="PT. LASUARINDO Logo" class="h-10 w-auto object-contain">
+                <span>LASUARINDO GROUP</span>
             </div>
             <p class="font-body text-body-md text-surface-variant/70 max-w-sm mb-6">
                 Membangun Bisnis, Menciptakan Dampak. Perusahaan Bisnis &amp; Investasi Terpadu Mendorong Pertumbuhan untuk Masa Depan yang Lebih Baik.

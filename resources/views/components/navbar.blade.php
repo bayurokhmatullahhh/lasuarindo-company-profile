@@ -2,9 +2,9 @@
 <nav id="main-navbar" class="fixed top-0 w-full z-50 glass-nav border-b border-outline-variant/30 transition-all duration-300">
     <div class="flex justify-between items-center px-gutter py-4 max-w-[1280px] mx-auto">
         {{-- Logo --}}
-        <a href="{{ route('beranda') }}" class="font-display text-xl font-bold text-on-surface flex items-center gap-2 hover:opacity-80 transition-opacity">
-            <span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">all_inclusive</span>
-            LASUARINDO GROUP
+        <a href="{{ route('beranda') }}" class="font-display text-xl font-bold text-on-surface flex items-center gap-3 hover:opacity-80 transition-opacity">
+            <img src="{{ asset('images/logoHD-rmv.png') }}" alt="PT. LASUARINDO Logo" class="h-10 w-auto object-contain">
+            <span>LASUARINDO GROUP</span>
         </a>
 
         {{-- Desktop Menu --}}

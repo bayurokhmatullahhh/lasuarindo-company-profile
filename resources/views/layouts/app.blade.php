@@ -71,7 +71,11 @@
     </main>
 
     {{-- Footer --}}
-    @include('components.footer')
+    @if(View::hasSection('footer'))
+        @yield('footer')
+    @else
+        @include('components.footer')
+    @endif
 
     {{-- Back to Top --}}
     <button id="back-to-top" class="back-to-top" aria-label="Kembali ke atas">
