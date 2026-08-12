@@ -452,3 +452,24 @@ body {
         font-size: 36px;
     }
 }
+
+/* ============================================
+   Footer Responsive Grid
+   ============================================ */
+@media (max-width: 1024px) {
+    .footer-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+    .footer-gallery-grid {
+        grid-template-columns: repeat(3, 1fr) !important;
+    }
+}
+
+@media (max-width: 640px) {
+    .footer-grid {
+        grid-template-columns: 1fr !important;
+    }
+    .footer-gallery-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+}

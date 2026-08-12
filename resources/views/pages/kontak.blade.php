@@ -244,30 +244,29 @@ DALAM <span class="text-gradient">PERJALANAN INI</span>
 
 @section('footer')
 {{-- Footer Khusus Kontak Page (Desain Minimal) --}}
-<footer class="bg-on-background text-white w-full py-10 border-t border-surface-variant/20">
-    <div class="max-w-[1280px] mx-auto px-gutter flex flex-col lg:flex-row items-center justify-between gap-6">
+<footer class="bg-[#121212] text-white w-full pt-16 pb-12 border-t border-white/5">
+    <div class="max-w-[1280px] mx-auto px-gutter flex flex-col lg:flex-row justify-between items-start gap-8 lg:gap-4">
         {{-- Brand & Tagline --}}
-        <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+        <div class="flex flex-col gap-4 max-w-[320px] w-full text-center lg:text-left items-center lg:items-start">
             <a href="{{ route('beranda') }}" class="flex items-center gap-3 font-display text-2xl font-bold text-white hover:opacity-80 transition-opacity shrink-0">
-                <img src="{{ asset('images/logoHD-rmv.png') }}" alt="PT. LASUARINDO Logo" class="h-9 w-auto object-contain">
-                <span class="tracking-wider">LASUARINDO</span>
+                <img src="{{ asset('images/logoHD-rmv.png') }}" alt="PT. LASUARINDO Logo" class="h-8 w-auto object-contain">
+                <span class="tracking-wider uppercase">LASUARINDO</span>
             </a>
-            <span class="hidden sm:inline text-surface-variant/30">|</span>
-            <p class="font-body text-sm text-surface-variant/70 max-w-md">
+            <p class="font-body text-sm text-white/50 leading-relaxed max-w-[280px]">
                 Membangun Bisnis, Menciptakan Dampak. Sebuah ekosistem teknologi kreatif dan gaya hidup.
             </p>
         </div>
 
         {{-- Legal / Footer Links --}}
-        <div class="flex flex-wrap justify-center items-center gap-6 font-body text-sm text-surface-variant font-medium">
-            <a href="#" class="hover:text-surface transition-colors">Kebijakan Privasi</a>
-            <a href="#" class="hover:text-surface transition-colors">Ketentuan Layanan</a>
-            <a href="{{ route('kontak') }}" class="hover:text-surface transition-colors">Hubungan Investor</a>
-            <a href="{{ route('kontak') }}" class="hover:text-surface transition-colors">Kantor Global</a>
+        <div class="flex flex-wrap justify-center lg:justify-start gap-x-8 gap-y-4 lg:pt-2 w-full lg:w-auto">
+            <a href="{{ route('kebijakan-privasi') }}" class="font-heading text-sm font-semibold text-white/50 hover:text-white transition-colors">Kebijakan Privasi</a>
+            <a href="#" class="font-heading text-sm font-semibold text-white/50 hover:text-white transition-colors">Ketentuan Layanan</a>
+            <a href="{{ route('kontak') }}" class="font-heading text-sm font-semibold text-white/50 hover:text-white transition-colors">Hubungan Investor</a>
+            <a href="{{ route('kontak') }}" class="font-heading text-sm font-semibold text-white/50 hover:text-white transition-colors">Kantor Global</a>
         </div>
 
         {{-- Copyright --}}
-        <div class="font-body text-sm text-surface-variant/50 text-center lg:text-right shrink-0">
+        <div class="font-body text-sm text-white/40 text-center lg:text-right shrink-0 lg:self-end lg:pb-1 w-full lg:w-auto mt-4 lg:mt-0">
             &copy; {{ date('Y') }} PT Lasuarindo Group.
         </div>
     </div>
